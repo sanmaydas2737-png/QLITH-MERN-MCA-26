@@ -1,0 +1,80 @@
+/*h1{
+    border: 2px solid red;
+}
+
+#heading-id{
+    background-color: aqua;
+   
+}
+.this-class-heading{
+    background-color: blue;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+group selector
+p, button, span, ul, li, #heading-id{
+    border: 5px solid yellow;
+} */
+ .container{
+    border: 2px solid orange;
+ }
+ .container p{
+    background-color: aqua;
+ }
+ .container > p{
+    border: 5px solid blue;
+ }
+ .container > div > div p + button{
+    background: red;
+ }
+ #pseudo-container button{
+    border: 2px solid red;
+    background-color: burlywood;
+ }
+  #pseudo-container button:hover{
+    background-color: green;
+    
+    
+ }
+ #pseudo-container > p{
+    background-color: coral;
+ }
+    #pseudo-container > a:active{
+        background-color: brown;
+    }
+    #pseudo-container ul li:nth-child(even){
+        background-color: darkturquoise;
+    }
+    #pseudo-container  ul li:nth-child(odd){
+        background-color: rgb(236, 148, 16);
+    }
+    #pseudo-ele-container p::first-line{
+        
+        background-color: blueviolet;
+    }
+    #pseudo-ele-container p::first-letter{
+        background-color: chartreuse;
+        font-size: larger;
+    }
+    #pseudo-ele-container h1{
+        border: 2px solid red;
+    }
+    #pseudo-ele-container h1::before{
+        content: "This is from before";
+    }
+    #pseudo-ele-container h1::after{
+        content: "this is from after";
+    }
+    #pseudo-ele-container input{
+        border: 1px solid red;
+    }
+    #pseudo-ele-container input::placeholder{
+        background-color: aquamarine;
+    }
+        
+   

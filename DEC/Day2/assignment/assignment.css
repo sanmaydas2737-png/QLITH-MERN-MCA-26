@@ -1,0 +1,62 @@
+#container{
+    border: 2px solid black;
+    background-color: aqua;
+}
+#container a{
+    border: 2px solid black;
+    background-color: aliceblue;
+}
+#about-me{
+    border: 2px solid black;
+    background-color: bisque;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+
+}
+#about-me p{
+    text-align:left;
+    font-size: 18px;
+}
+#about-me img{
+    border: 2px solid black;
+    object-fit: cover;
+}
+.skill-ss{
+    border: 2px solid black;
+    background-color: aqua;
+    width: fit-content;
+    font-size: 30px;
+}
+.skill-ss span{
+    border: 2px solid black;
+    font-size: 30px;
+    background-color: blueviolet;
+    
+}
+.hobbies{
+    border: 2px solid black;
+    background-color: darkorchid;
+    width: fit-content;
+    font-size: 30px ;
+}
+.hobbies span{
+    border: 2px solid black;
+    font-size: 30px;
+    background-color: aliceblue;
+
+}
+.contact{
+    border: 2px solid black;
+    background-color: lightgreen;
+}
+.contact h2{
+    text-align:center;
+}
+.contact button{
+    background-color: blueviolet;
+}
+.sanmay{
+    border: 2px solid black;
+    background-color: aqua;
+}
