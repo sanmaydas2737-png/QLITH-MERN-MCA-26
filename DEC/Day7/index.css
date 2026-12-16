@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.flex-container{
+    border: 2px solid red;
+    background-color: whitesmoke;
+    display: flex;
+/* 
+    flex-direction: row; */
+    /* flex-direction: column; */
+    /* flex-direction:row-reverse; */
+    /* flex-direction: column-reverse; */
+/* 
+    justify-content: flex-start;
+    justify-content: flex-end;
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: space-evenly;
+    justify-content: center;  */
+/* 
+    height: 500px;
+    align-items: end;
+    align-items: baseline;
+    align-items: center; */
+
+    /* flex-wrap: wrap;
+    flex-wrap:nowrap;
+    flex-wrap:wrap-reverse;
+
+    row-gap: 20px;
+    column-gap: 10px; */
+
+    gap: 20px 10px;
+    gap: 10px;
+
+
+}
+.flex-container-child{
+    border: 2px solid green;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+
+.grow-container{
+    border: 2px solid red;
+    background-color: yellow;
+
+    display: flex;
+}
+.grow-child-container{
+    height: 100px;
+    width: 100px;
+    border: 2px solid rgb(207, 26, 140);
+   
+}
+.grow-child-container:first-child{
+    background-color: blue;
+     flex-grow: 1;
+}
+.grow-child-container:nth-child(2){
+    background-color: rgb(10, 211, 20);
+    border: 2px solid aquamarine ;
+    flex-grow: 4;
+}
+.grow-child-container:last-child{
+    background-color: darkorange;
+    flex-grow: 1;
+}
+
+.srink-container{
+    border: 2px solid blueviolet;
+    background-color: beige;
+    display: flex;
+}
+.srink-child-container{
+    border: 2px solid green;
+    height: 100px;
+    width: 100px;
+}
+.srink-child-container:first-child{
+    background-color: yellow;
+    flex-shrink: 1;
+}
+.srink-child-container:nth-child(2){
+    background-color: rgb(102, 7, 210);
+    flex-shrink: 4;
+}
+.srink-child-container:last-child{
+    background-color: rgb(9, 141, 211);
+    flex-shrink: 1;
+}
+
+.order-container{
+    border: 2px solid red;
+    background-color: burlywood;
+    display: flex;
+}
+.order-child-container{
+    border: 2px solid orange;
+    height: 100px;
+    width: 100px;
+}
+.order-child-container:first-child{
+    background-color: aqua;
+    order: 2;
+}
+.order-child-container:nth-child(2){
+    background-color: rgb(31, 6, 110);
+    order: 4;
+}
+.order-child-container:last-child{
+    background-color: rgb(168, 8, 75);
+    order: 3;
+}
+

@@ -38,12 +38,16 @@ h1{
     
 }
 #gradient-col{
-    height: 400px;
+    height: 500px;
     background: linear-gradient(to bottom,blue,aqua,green );
 }
 #gradient-circle{
     height: 500px;
     background: radial-gradient(#FF7169,#FE8D4F,#FE9C45,#F27C3F,#D73833,#C51034,#8F1C8A,#7B20A6,#6028CF);
+}
+.gradient-2{
+    height: 500px;
+    background: linear-gradient(148deg,white,rgb(101, 202, 101),blue);
 }
 #gradient-conic{
     height: 500px;

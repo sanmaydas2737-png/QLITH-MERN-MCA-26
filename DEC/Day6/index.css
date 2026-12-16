@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+ 
+}
+/* .container-class{
+    border: 2px solid brown;
+    background-color: blue;
+    color: aliceblue;
+}
+#content{
+    background-color: darkmagenta;
+    border: 2px solid yellow;
+} */
+ /* h1,h3, .css-class{
+    border: 2px solid red;
+    background-color: aqua;
+ } */
+
+ /* .container{
+    border: 2px solid red;
+ }
+ .container p{
+    /* background-color: brown; */
+ /* } */
+
+ /* .container > p {
+    background-color: pink;
+ }
+ .container > p ~ h1{
+    background-color: green;
+ }
+ .container > p + h1{
+    background-color: beige;
+ } */ 
+
+ button:hover{
+    background-color: red;
+    border: 5px solid yellow;
+ }
+  .container p:first-child{
+    /* background-color: yellow; */
+ } 
+  .container p:last-child{
+    /* background-color: rgb(21, 8, 206); */
+ }
+ .container p:nth-child(4){
+    /* background-color: purple; */
+ }
+ 
+ .container p:nth-child(odd){
+    /* background-color: chartreuse; */
+ }
+ .container p:nth-child(even){
+    /* background-color: red; */
+ } 
+
+ #id-selectors{
+    border: 2px solid violet;
+ }
+ #id-selectors p::before{
+   /* content: "this is content from css";
+   background-color: red; */
+ }
+ #id-selectors p::after{
+    /* content: "this is the end.";
+    background-color: red; */
+ }
+ #id-selectors p::first-line{
+    background-color: greenyellow;
+ }
+ #id-selectors p::first-letter{
+    font-size: 100px;
+ }
+ #id-selectors input::placeholder{
+    background-color: blue;
+ }
